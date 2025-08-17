@@ -23,7 +23,7 @@ A Python script using the Scapy library to perform an ARP spoofing attack. This 
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/your-username/arp-spoof-mitm-tool.git](https://github.com/your-username/arp-spoof-mitm-tool.git)
+    git clone https://github.com/Ashin-06/arp-spoof-mitm-tool.git
     cd arp-spoof-mitm-tool
     ```
 
